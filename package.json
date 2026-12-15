@@ -1,0 +1,12 @@
+{
+  "name": "gestion-empresarial-mfa",
+  "private": true,
+  "version": "0.3.1",
+  "description": "Ra\u00edz del monorepo. La aplicaci\u00f3n vive en web/.",
+  "scripts": {
+    "build": "npm --prefix web ci && npm --prefix web run build",
+    "typecheck": "npm --prefix web run typecheck",
+    "test": "npm --prefix web test",
+    "dev": "npm --prefix web run dev"
+  }
+}
